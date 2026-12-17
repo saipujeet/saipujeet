@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi there, I'm Sai Pujeet 👋
 
-<!--
-**saipujeet/saipujeet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Java Developer | Backend Development | Problem Solving
 
-Here are some ideas to get you started:
+I'm a passionate software developer interested in building practical applications and solving real-world problems through technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Strong foundation in Core Java and Object-Oriented Programming.
+- 🌱 Currently strengthening Spring Boot and SQL.
+- 🚀 Developing real-world full-stack projects.
+- 🧠 Practicing Data Structures and Algorithms.
+- 🎯 Aspiring Java Backend Developer.
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+- Java
+- JavaScript
+
+**Frontend**
+- HTML
+- CSS
+- JavaScript
+
+**Backend & Database**
+- Java
+- Spring Boot (Learning)
+- SQL (Improving)
+
+**Tools**
+- Git
+- GitHub
+
+## 🚀 Featured Projects
+
+### FoodBridge
+Smart Time-Aware Surplus Food Distribution & NGO Matching System.
+
+A project focused on connecting food donors with nearby NGOs through distance-based food matching and delivery coordination.
+
+[View Project](https://github.com/saipujeet/food-bridge)
+
+## 📚 Currently Working On
+- Strengthening Java Backend Development.
+- Learning Spring Boot and database integration.
+- Building practical software development projects.
+- Improving problem-solving skills.
+
+## 🤝 Connect With Me
+
+- GitHub: [@saipujeet](https://github.com/saipujeet)
